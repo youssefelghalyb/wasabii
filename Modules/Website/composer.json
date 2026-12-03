@@ -1,0 +1,22 @@
+{
+    "name": "wasabii/website",
+    "description": "Public marketing website",
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Website\\": "app/",
+            "Modules\\Website\\Database\\Factories\\": "database/factories/",
+            "Modules\\Website\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Website\\Tests\\": "tests/"
+        }
+    }
+}

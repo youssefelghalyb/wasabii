@@ -1,7 +1,7 @@
 {
     "name": "Admin",
     "alias": "admin",
-    "description": "",
+    "description": "Admin and team dashboard",
     "keywords": [],
     "priority": 0,
     "providers": [
