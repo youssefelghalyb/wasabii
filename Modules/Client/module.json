@@ -1,0 +1,11 @@
+{
+    "name": "Client",
+    "alias": "client",
+    "description": "Client portal",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Client\\Providers\\ClientServiceProvider"
+    ],
+    "files": []
+}

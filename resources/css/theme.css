@@ -1,0 +1,24 @@
+/* Wassabii design tokens, shared by the website and the dashboards (Tailwind v4 @theme). */
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+    --font-display: 'Big Shoulders Display', 'Arial Narrow', Impact, sans-serif;
+
+    --color-cream: #f3f1ea;
+    --color-paper: #fdfdf9;
+    --color-sand: #e8e4dc;
+    --color-ink: #1f221c;
+    --color-muted: #6a6d64;
+    --color-olive: #4b5f35;
+    --color-olive-dark: #3a4a28;
+    --color-sage: #c5d1b0;
+    --color-forest: #2b3029;
+    --color-night: #171a14;
+    --color-line: #d6d3c8;
+    --color-lime: #a6ff5e;
+    --color-danger: #a3402f;
+    --color-amber: #b7791f;
+    --color-sky: #2f6aa3;
+
+    --ease-out-soft: cubic-bezier(.2, .9, .2, 1);
+}

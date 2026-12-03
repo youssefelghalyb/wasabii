@@ -1,0 +1,22 @@
+{
+    "name": "wasabii/client",
+    "description": "Client portal",
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Client\\": "app/",
+            "Modules\\Client\\Database\\Factories\\": "database/factories/",
+            "Modules\\Client\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Client\\Tests\\": "tests/"
+        }
+    }
+}
