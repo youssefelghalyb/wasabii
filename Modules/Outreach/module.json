@@ -1,0 +1,11 @@
+{
+    "name": "Outreach",
+    "alias": "outreach",
+    "description": "AI-powered company outreach: import, research, landing page concepts and test emails",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Outreach\\Providers\\OutreachServiceProvider"
+    ],
+    "files": []
+}
