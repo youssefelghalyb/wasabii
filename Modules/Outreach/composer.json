@@ -1,0 +1,22 @@
+{
+    "name": "wasabii/outreach",
+    "description": "AI outreach",
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Outreach\\": "app/",
+            "Modules\\Outreach\\Database\\Factories\\": "database/factories/",
+            "Modules\\Outreach\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Outreach\\Tests\\": "tests/"
+        }
+    }
+}

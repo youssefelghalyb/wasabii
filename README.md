@@ -41,6 +41,20 @@ Demo logins (local seed, password `password`): `admin@wassabii.test` (admin), `t
 
 Emails use `MAIL_MAILER=log` by default — configure SMTP in `.env` for real delivery. Run `php artisan schedule:work` (or a cron) so unpaid invoices are flagged overdue daily (`wasabii:mark-overdue`).
 
+## AI Outreach module (`Modules/Outreach`)
+
+Admin → **Outreach**: import companies from Excel/CSV, research each one with AI, generate a validated landing-page concept, publish a secret preview link and draft an outreach email.
+
+**Safety: email is local-test-only.** Every outreach email is delivered only to `OUTREACH_TEST_RECIPIENT` through a local mailer (`log`, `array`, or SMTP to localhost/Mailpit-style hosts). Sending is refused when `OUTREACH_TEST_MODE` is not `true`, when the recipient is invalid, or when the mailer looks like a real SMTP service. The contact's real address is stored (`intended_recipient`) but never used for delivery. There is no production sending mode.
+
+Environment (see `.env.example`): `OUTREACH_TEST_MODE`, `OUTREACH_TEST_RECIPIENT`, `OUTREACH_MAILER`, `OUTREACH_ALLOWED_MAIL_HOSTS`, `AI_PROVIDER`, `GEMINI_API_KEY`, `GEMINI_MODEL`, `GEMINI_MAX_RETRIES`, `GEMINI_TIMEOUT`, `AI_DAILY_REQUEST_LIMIT`, `AI_MAX_CONCURRENT_REQUESTS`, `AI_ENABLE_WEB_RESEARCH`. Keys live in the environment only.
+
+Local mail testing (example with Mailpit on the default port): `MAIL_MAILER=smtp`, `MAIL_HOST=127.0.0.1`, `MAIL_PORT=1025`, then open the Mailpit UI to see messages. With `MAIL_MAILER=log`, messages are written to `storage/logs/laravel.log`.
+
+Queues: set `QUEUE_CONNECTION=database`, run `php artisan queue:work --tries=4`. With `sync` (default) everything runs inline.
+
+Tests (fake AI, no key needed): `php artisan test --filter=Outreach` or `vendor/bin/phpunit Modules/Outreach/tests`.
+
 ## Tests
 
 ```bash

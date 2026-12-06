@@ -15,6 +15,8 @@
 @foreach($items as [$route, $label, $icon, $match, $count])
     <a href="{{ route($route) }}" @class(['side-link', 'active' => request()->routeIs($match)])><x-core::icon :name="$icon" /> {{ $label }} @if($count)<span class="side-count">{{ $count }}</span>@endif</a>
 @endforeach
+<p class="side-label">AI Outreach</p>
+<a href="{{ route('admin.outreach.dashboard') }}" @class(['side-link', 'active' => request()->routeIs('admin.outreach.*')])><x-core::icon name="sparkle" /> Outreach</a>
 <p class="side-label">Website</p>
 @foreach($site as [$route, $label, $icon, $match, $count])
     <a href="{{ route($route) }}" @class(['side-link', 'active' => request()->routeIs($match)])><x-core::icon :name="$icon" /> {{ $label }} @if($count)<span class="side-count">{{ $count }}</span>@endif</a>

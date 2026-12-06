@@ -2,5 +2,6 @@
     "Core": true,
     "Website": true,
     "Admin": true,
-    "Client": true
+    "Client": true,
+    "Outreach": true
 }
